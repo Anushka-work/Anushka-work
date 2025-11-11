@@ -1,7 +1,7 @@
-# 💫 About Me:
-      A Computer Science student keen on learning more about Full Stack Development.
-      🏫 Pursuing my B. Tech in Computer Science and Engineering from Bharati Vidyapeeth (DU) College of Engineering.
-      🌱 I’m currently learning Backend 
+# 💫 I am Anushka Singh 
+   A Computer Science student keen on learning more about Full Stack Development.
+   🏫 Pursuing my B. Tech in Computer Science and Engineering from Bharati Vidyapeeth (DU) College of Engineering.
+   🌱 I’m currently learning Backend 
 
 
 ## 🌐 Socials:
